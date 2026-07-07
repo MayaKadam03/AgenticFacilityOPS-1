@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Agent Modules — Agentic FacilityOps AI Platform</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ================= SIDEBAR ================= -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M16 4L28 12L28 22L16 30L4 22L4 12L16 4Z" fill="url(#sidebar-gradient)"/>
+          <defs>
+            <linearGradient id="sidebar-gradient" x1="4" y1="4" x2="28" y2="30">
+              <stop offset="0%" stop-color="#6366F1"/>
+              <stop offset="100%" stop-color="#8B5CF6"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <div class="brand-title">Agentic<br>Facility Ops AI</div>
+        <div class="brand-sub">PLATFORM</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="#" class="nav-item" data-icon="overview">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M2 2h5v5H2zM9 2h5v5H9zM2 9h5v5H2zM9 9h5v5H9z" opacity="0.6"/>
+        </svg>
+        Overview
+      </a>
+      <a href="#" class="nav-item" data-icon="dashboard">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <rect x="2" y="6" width="12" height="8" rx="1" opacity="0.6"/>
+          <path d="M4 3h8v2H4z" opacity="0.6"/>
+        </svg>
+        Dashboard
+      </a>
+      <a href="#" class="nav-item" data-icon="agents">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <circle cx="8" cy="5" r="2" opacity="0.6"/>
+          <path d="M4 13c0-2.2 1.8-4 4-4s4 1.8 4 4" opacity="0.6"/>
+        </svg>
+        AI Agents
+      </a>
+      <a href="#" class="nav-item active" data-icon="modules">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <rect x="2" y="2" width="5" height="5" rx="1"/>
+          <rect x="9" y="2" width="5" height="5" rx="1"/>
+          <rect x="2" y="9" width="5" height="5" rx="1"/>
+          <rect x="9" y="9" width="5" height="5" rx="1"/>
+        </svg>
+        Modules
+      </a>
+      <a href="#" class="nav-item" data-icon="workorders">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <rect x="3" y="2" width="10" height="12" rx="1" opacity="0.6"/>
+          <path d="M6 6h4M6 9h3" opacity="0.6"/>
+        </svg>
+        Work Orders
+      </a>
+      <a href="#" class="nav-item" data-icon="assets">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <rect x="2" y="6" width="12" height="8" rx="1" opacity="0.6"/>
+          <path d="M5 6V4h6v2" opacity="0.6"/>
+        </svg>
+        Assets
+      </a>
+      <a href="#" class="nav-item" data-icon="monitoring">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M2 12h2l2-4 2 8 2-6h2l2 2h2" stroke="currentColor" fill="none" stroke-width="1.5" opacity="0.6"/>
+        </svg>
+        Monitoring
+      </a>
+      <a href="#" class="nav-item" data-icon="analytics">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <rect x="3" y="9" width="2" height="5" opacity="0.6"/>
+          <rect x="7" y="6" width="2" height="8" opacity="0.6"/>
+          <rect x="11" y="3" width="2" height="11" opacity="0.6"/>
+        </svg>
+        Analytics
+      </a>
+      <a href="#" class="nav-item" data-icon="reports">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <rect x="3" y="2" width="10" height="12" rx="1" opacity="0.6"/>
+          <path d="M6 5h4M6 8h4M6 11h2" opacity="0.6"/>
+        </svg>
+        Reports
+      </a>
+      <a href="#" class="nav-item" data-icon="alerts">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M8 2l6 10H2L8 2z" opacity="0.6"/>
+          <circle cx="8" cy="14" r="1"/>
+        </svg>
+        Alerts
+      </a>
+      <a href="#" class="nav-item" data-icon="schedules">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <rect x="2" y="3" width="12" height="11" rx="1" opacity="0.6"/>
+          <path d="M5 1v3M11 1v3M2 6h12" opacity="0.6"/>
+        </svg>
+        Schedules
+      </a>
+      <a href="#" class="nav-item" data-icon="integrations">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <circle cx="4" cy="4" r="2" opacity="0.6"/>
+          <circle cx="12" cy="12" r="2" opacity="0.6"/>
+          <path d="M6 6l4 4" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+        </svg>
+        Integrations
+      </a>
+      <a href="#" class="nav-item" data-icon="settings">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <circle cx="8" cy="8" r="3" opacity="0.6"/>
+          <path d="M8 2v2M8 12v2M2 8h2M12 8h2M4 4l1.5 1.5M10.5 10.5L12 12M12 4l-1.5 1.5M5.5 10.5L4 12" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+        </svg>
+        Settings
+      </a>
+    </nav>
+
+    <div class="ai-assistant">
+      <div class="ai-assistant-top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M9 9h.01M15 9h.01M8 13h8"/>
+        </svg>
+        <div>
+          <div class="ai-title">AI Assistant</div>
+          <div class="ai-status">Online</div>
+        </div>
+      </div>
+      <p>Ask anything about your facility operations…</p>
+      <button class="btn btn-ask">Ask AI 
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M5 3l6 5-6 5V3z"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="user-row">
+      <div class="avatar">AM</div>
+      <div class="user-info">
+        <div class="user-name">Arjun Mehta</div>
+        <div class="user-role">Facility Manager</div>
+      </div>
+      <span class="chev">⌄</span>
+    </div>
+    <a href="#" class="logout">Logout</a>
+  </aside>
+
+  <!-- ================= MAIN ================= -->
+  <main class="main">
+
+    <!-- Top bar -->
+    <header class="topbar">
+      <button class="icon-btn menu-btn" aria-label="Toggle menu">☰</button>
+      <div class="search">
+        <span class="search-ico">⌕</span>
+        <input type="text" placeholder="Search for assets, work orders, tickets…">
+        <span class="kbd">⌘K</span>
+      </div>
+      <div class="topbar-right">
+        <button class="icon-btn" aria-label="Notifications">
+          🔔<span class="badge">4</span>
+        </button>
+        <button class="icon-btn" aria-label="Help">?</button>
+        <button class="office-pill">🏢 Head Office <span class="chev">⌄</span></button>
+      </div>
+    </header>
+
+    <!-- Page header -->
+    <section class="page-head">
+      <div>
+        <h1>AI Agent Modules</h1>
+        <p>Autonomous AI agents working together to optimize your facility operations.</p>
+      </div>
+      <button class="btn btn-primary">+ Add New Module</button>
+    </section>
+
+    <!-- KPI summary -->
+    <section class="kpi-grid">
+      <div class="kpi-card kpi-blue">
+        <div class="kpi-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M12 1v6M12 17v6M4.2 4.2l4.2 4.2M15.6 15.6l4.2 4.2M1 12h6M17 12h6M4.2 19.8l4.2-4.2M15.6 8.4l4.2-4.2"/>
+          </svg>
+        </div>
+        <div class="kpi-num">4</div>
+        <div class="kpi-label">Active Modules</div>
+        <div class="kpi-sub">running smoothly <span class="kpi-check">✓</span></div>
+      </div>
+      <div class="kpi-card kpi-green">
+        <div class="kpi-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 12l5 5L21 4"/>
+          </svg>
+        </div>
+        <div class="kpi-num">12.4%</div>
+        <div class="kpi-label">Avg. Efficiency Gain</div>
+        <div class="kpi-sub">this month <span class="kpi-trend">↗</span></div>
+      </div>
+      <div class="kpi-card kpi-amber">
+        <div class="kpi-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M13 2L3 14h8l-1 8 10-12h-8l1-8z"/>
+          </svg>
+        </div>
+        <div class="kpi-num">18.7%</div>
+        <div class="kpi-label">Energy Savings</div>
+        <div class="kpi-sub">this month <span class="kpi-trend">↗</span></div>
+      </div>
+      <div class="kpi-card kpi-purple">
+        <div class="kpi-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M12 6v6l4 2"/>
+          </svg>
+        </div>
+        <div class="kpi-num">₹2.45L</div>
+        <div class="kpi-label">Cost Savings</div>
+        <div class="kpi-sub">this month <span class="kpi-trend">↗</span></div>
+      </div>
+    </section>
+
+    <!-- Filter tabs -->
+    <section class="filter-row">
+      <div class="tabs">
+        <button class="tab active" data-filter="all">All Modules</button>
+        <button class="tab" data-filter="operations">Operations</button>
+        <button class="tab" data-filter="maintenance">Maintenance</button>
+        <button class="tab" data-filter="sustainability">Sustainability</button>
+        <button class="tab" data-filter="security">Security</button>
+      </div>
+      <div class="view-toggle">
+        <button class="view-btn active" data-view="grid">▦</button>
+        <button class="view-btn" data-view="list">☰</button>
+      </div>
+    </section>
+
+    <!-- Module cards -->
+    <section class="modules" id="modules-list">
+      <!-- rendered by dashboard.js -->
+    </section>
+
+    <!-- Orchestration footer -->
+    <section class="orchestration">
+      <div class="orch-text">
+        <h3>AI Agents Working Together</h3>
+        <p>Our agents collaborate autonomously to deliver smarter, safer and more efficient facilities.</p>
+        <button class="btn btn-outline">View Orchestration Flow</button>
+      </div>
+      <div class="orch-flow" id="orch-flow"></div>
+    </section>
+
+  </main>
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
