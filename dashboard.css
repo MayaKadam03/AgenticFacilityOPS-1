@@ -937,3 +937,102 @@ button { font-family: var(--sans); cursor: pointer; }
     flex-wrap: wrap;
   }
 }
+/* ===========================
+   Live AI Agents
+=========================== */
+
+.live-agents{
+    margin-top:40px;
+}
+
+.live-agents h2{
+    font-size:28px;
+    margin-bottom:25px;
+}
+
+.agent-demo-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.agent-demo-card{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.06);
+
+    border:1px solid #ECECEC;
+}
+
+.agent-demo-card h3{
+
+    margin-bottom:15px;
+
+    font-size:22px;
+}
+
+.agent-status{
+
+    display:inline-block;
+
+    padding:6px 14px;
+
+    background:#dcfce7;
+
+    color:#16a34a;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    margin-bottom:18px;
+}
+
+.metric{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin:10px 0;
+
+    font-size:15px;
+}
+
+.agent-demo-card ul{
+
+    margin-top:15px;
+
+    padding-left:20px;
+}
+
+.agent-demo-card button{
+
+    margin-top:20px;
+
+    background:#4F46E5;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:12px 20px;
+
+    cursor:pointer;
+
+    font-weight:600;
+}
+
+.agent-demo-card button:hover{
+
+    background:#4338CA;
+}

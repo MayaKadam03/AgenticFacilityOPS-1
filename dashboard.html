@@ -262,7 +262,129 @@
       </div>
       <div class="orch-flow" id="orch-flow"></div>
     </section>
+    <!-- ================= Live AI Agent Demonstration ================= -->
 
+<section class="live-agents">
+
+    <div class="live-agent-heading">
+        <h2>Live AI Agent Demonstration</h2>
+        <p>Monitor AI agents performing real-time facility operations using simulated static data.</p>
+    </div>
+
+    <div class="agent-demo-grid">
+
+        <!-- ================= Energy Optimization Agent ================= -->
+
+        <div class="agent-demo-card">
+
+            <div class="agent-header">
+                <h3>⚡ Energy Optimization Agent</h3>
+                <span class="agent-status running">Running</span>
+            </div>
+
+            <div class="metric">
+                <span>Today's Energy Consumption</span>
+                <strong>485 kWh</strong>
+            </div>
+
+            <div class="metric">
+                <span>Energy Savings</span>
+                <strong>12.4%</strong>
+            </div>
+
+            <div class="metric">
+                <span>Carbon Reduction</span>
+                <strong>31 kg CO₂</strong>
+            </div>
+
+            <div class="metric">
+                <span>AI Confidence</span>
+                <strong>97%</strong>
+            </div>
+
+            <div class="recommendations">
+                <h4>AI Recommendations</h4>
+
+                <ul>
+                    <li>Reduce HVAC temperature by 2°C</li>
+                    <li>Turn off unused lighting</li>
+                    <li>Enable Eco Mode during non-working hours</li>
+                    <li>Shift heavy equipment to off-peak hours</li>
+                </ul>
+            </div>
+
+            <button onclick="runEnergyAgent()">
+                ▶ Run Agent
+            </button>
+
+        </div>
+
+
+
+        <!-- ================= Predictive Maintenance Agent ================= -->
+
+        <div class="agent-demo-card">
+
+            <div class="agent-header">
+                <h3>🔧 Predictive Maintenance Agent</h3>
+                <span class="agent-status running">Running</span>
+            </div>
+
+            <div class="metric">
+                <span>Machines Monitored</span>
+                <strong>48</strong>
+            </div>
+
+            <div class="metric">
+                <span>Healthy Machines</span>
+                <strong>46</strong>
+            </div>
+
+            <div class="metric">
+                <span>Warning</span>
+                <strong>2</strong>
+            </div>
+
+            <div class="metric">
+                <span>Critical</span>
+                <strong>0</strong>
+            </div>
+
+            <div class="prediction">
+
+                <h4>Prediction</h4>
+
+                <p>
+                    Bearing wear detected in <strong>AHU-03</strong>.
+                    Estimated failure within <strong>6 days</strong>.
+                </p>
+
+            </div>
+
+            <div class="recommendations">
+
+                <h4>Maintenance Recommendations</h4>
+
+                <ul>
+                    <li>Replace motor bearing</li>
+                    <li>Schedule inspection tomorrow</li>
+                    <li>Lubricate moving components</li>
+                    <li>Notify maintenance engineer</li>
+                </ul>
+
+            </div>
+
+            <button onclick="runMaintenanceAgent()">
+                ▶ Run Scan
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+    
   </main>
 </div>
 

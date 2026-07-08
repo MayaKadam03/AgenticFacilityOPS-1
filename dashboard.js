@@ -294,3 +294,16 @@ document.addEventListener('DOMContentLoaded', () => {
     }, index * 100);
   });
 });
+
+
+function runEnergyAgent(){
+
+    alert("Energy Optimization Agent is running...");
+
+}
+
+function runMaintenanceAgent(){
+
+    alert("Maintenance Scan Started...");
+
+}
