@@ -260,7 +260,6 @@ if (searchInput) {
     // In a real app, this would filter the modules
   });
 }
-
 // ---- Keyboard shortcuts ----
 document.addEventListener('keydown', (e) => {
   // CMD/CTRL + K to focus search
